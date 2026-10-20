@@ -26,11 +26,14 @@ of the study analysis:
 
 * **`01.derived_data.R`**: `R` script to load and process data needed to perform 
 the analysis and model fitting. This script calls datasets that are only available
-upon request from the [:file_folder: raw_data](/analysis/data/raw_data) (this folder is
-empty in this repository).
+upon request from the [:file_folder: raw_data](/analysis/data/raw_data). This folder
+contains the original and derived shapefiles for the MoH zones that were used to 
+aggregate the data by city area.
 The script produces processed datasets at the household-level, that are also 
 only available upon request, and at the city area-level, which are available in 
-[:file_folder: area_level_data](/analysis/data/derived_data/area_level_data).
+[:file_folder: area_level_data](/analysis/data/derived_data/area_level_data). 
+This folder also contains the spatial object for the city areas used in the 
+city area-level analysis (`sf.area.rds`). 
 
  
 * **`02.model_fitting.R`**: `R` script to fit models using R-INLA and STAN at the \

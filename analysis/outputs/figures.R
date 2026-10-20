@@ -149,6 +149,10 @@ sf.area <- st_buffer(sf.area, -100) %>%
   mutate(m2 = st_area(geometry)) %>%
   mutate(km2 = m2 / 1000000)
 
+plot(sf.area["area"])  # Visual check of the area polygons
+
+# saveRDS(sf.area, here("analysis", "data", "derived_data", "sf.area.rds"))  # Save the area polygons 
+
 # ---- 1.2 Generate map of Ae. aegypti PCR tested females by area ----
 
 # Prepare mosquito surveillance data for mapping
