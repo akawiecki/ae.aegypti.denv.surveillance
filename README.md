@@ -16,7 +16,7 @@ Xiaoli Dong,
 Thomas W. Scott,
 Amy C. Morrison,
 Christopher M. Barker*.
-> JOURNAL <https://doi.org/DOI>
+> PLOS Neglected Tropical Diseases <https://doi.org/10.1371/journal.pntd.0014929>
 
 --------------------------------------------------------------------------------
 ## Contents of the repository
@@ -184,10 +184,10 @@ their non-standard installation sources. Please install them manually.
 
 Please cite this compendium as:
 
-> Kawiecki, (2025). *Compendium of R code and data for
+> AB Kawiecki, et. al (2026). *Compendium of R code and data for
 > `Temporal associations between Aedes aegypti infection dynamics and human dengue incidence during an urban epidemic in Iquitos, Peru (2010 - 2011)`*.
 > Accessed [Date]. Online at
-> <https://doi.org/>
+> <https://doi.org/10.1371/journal.pntd.0014929>
 
 ### Licenses
 
